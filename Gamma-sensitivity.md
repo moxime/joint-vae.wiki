@@ -1,0 +1,1 @@
+![figure](https://github.com/moxime/joint-vae/blob/master/results/acc-fpr-gamma.pdf)
